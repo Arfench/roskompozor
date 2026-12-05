@@ -5924,6 +5924,7 @@ vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8551?security=reality&
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8553?security=reality&encryption=none&pbk=puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI&fp=firefox&type=tcp&sni=www.samsung.com&sid=0c519095
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8553?security=reality&sni=www.samsung.com&fp=firefox&pbk=puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI&sid=0c519095
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8559?security=reality&sni=www.apache.org&fp=firefox&pbk=Y0d24istb1kLX3gdhwtC-glu0SAudEiV3A3DIHTXS1Q&sid=56744993
+vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8560?security=reality&sni=www.asus.com&fp=firefox&pbk=NnyjD7J9dvYzvn-3eibTVARb-H-OxeBHuFyD_CbcMCM&sid=d8fb7d63
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8560?security=reality&sni=www.asus.com&fp=firefox&pbk=NnyjD7J9dvYzvn-3eibTVARb-H-OxeBHuFyD_CbcMCM&sid=d8fb7d63&encryption=none&type=tcp
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8561?security=reality&sni=www.ibm.com&fp=firefox&pbk=xvFyIg7ImBZcww1UlqQJiO4sg1j3xwymwxWKeQcXk2M&sid=6441b4de
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8562?type=tcp&security=reality&sni=www.adobe.com&fp=firefox&pbk=YLdhxvr3IyUZTGHCV18PYp3qC9f_9mVSitL9oX11VEI&sid=f31bb8dc
@@ -9431,6 +9432,7 @@ trojan://Z5lvhmLqSc@matrix.phonicsindia.mobi:48994?security=tls&sni=m.microsoft.
 trojan://Z5lvhmLqSc@matrix.phonicsindia.mobi:48994?sni=m.microsoft.com&allowInsecure=1&type=tcp&fp=chrome
 trojan://ZY07256934@cool-lioness.rooster465.autos:443?security=tls&insecure=1&allowInsecure=1&type=tcp&headerType=none
 trojan://ZY07256934@glowing-deer.rooster465.autos:443?security=tls&insecure=0&allowInsecure=0&type=tcp&headerType=none
+trojan://ZzuFxM5K7KTFfx3sScTrgzAn7wu45GtF@185.86.147.19:9444?security=tls&sni=vkc9.secured-by-tenzo.sbs&alpn=http/1.1&fp=edge
 trojan://_z63r_pP8D8H6fE95S5_u-n1fbB1cuCz@w93.way-net.ru:443?type=ws&security=tls&sni=w93.way-net.ru&fp=edge&alpn=h2&path=/trws
 trojan://a5inYFE=JGV89+hjxIqgDp1tcWBd6@80.173.230.196:26279?security=tls&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;sni=io.ozone.ru
 trojan://aDCk5ndEP4BSB60oUsAJHzS-xuGY6BFR@151.115.101.137:443?security=tls&fp=firefox&sni=static.24ip.me&alpn=h2,http/1.1
@@ -9518,7 +9520,6 @@ trojan://x.8ur1QiCyzlRHXeaB5UwoDfgZ04s@140.82.35.244:20994?security=tls&headerTy
 trojan://xhl549341@104.18.43.174:443?type=ws&security=tls&fp=chrome&sni=tro.baiyi.cloudns.org&alpn=h3
 trojan://xhl549341@172.64.152.241:443?type=ws&security=tls&fp=chrome&sni=tro.baiyi.cloudns.org&alpn=h3
 trojan://y0.qLgDed4ElASjr_3+B7kTVb9np1@83.172.159.181:17860?security=tls&headerType=none&type=tcp&sni=www.vk.ru
-trojan://yM4H6JypewQe2ELEdoR9cxV-aoyM53rP@185.86.147.19:9444?security=tls&sni=vkc9.secured-by-tenzo.sbs&alpn=http%2F1.1&fp=edge
 trojan://zhs000666@146.59.105.122:443?type=ws
 ss://037e395f-f79d-4d61-bb92-dafcc27e53ba@46.101.57.231:443?path=%2Fesoznjws&amp;security=tls&amp;encryption=none&amp;type=ws&amp;sni=m.vk.com
 ss://0f6c83bc-34ba-4ca1-96e6-08b3620cbce5@217.16.20.134:443?security=reality&amp;encryption=none&amp;pbk=24lsP7iRzgT7pMhCprlmHUB6_mbR17Pxc6P0R29f-Rk&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;sni=www.vk.com&amp;sid=35e15c94
