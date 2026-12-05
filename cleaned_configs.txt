@@ -472,6 +472,7 @@ vless://11f09daa-9895-49a3-b296-f2c636fa0c11@178.20.208.174:443?encryption=none&
 vless://11f09daa-9895-49a3-b296-f2c636fa0c11@api.troyinc.tech:443?encryption=none&flow=xtls-rprx-vision&headerType=none&pbk=HAa7kh5Q2fGd79w4-RwvDRWvEpDZlXkCCE_ZicLwMWg&security=reality&sid=abaa&sni=api.troyinc.tech&type=tcp
 vless://11f09daa-9895-49a3-b296-f2c636fa0c11@api.troyinc.tech:443?encryption=none&type=tcp&security=reality&pbk=HAa7kh5Q2fGd79w4-RwvDRWvEpDZlXkCCE_ZicLwMWg&sid=abaa&sni=api.troyinc.tech&fp=chrome&flow=xtls-rprx-vision
 vless://1265dfba-4ca9-4c69-bbc5-92d3261f9acb@185.86.147.184:10490?flow=xtls-rprx-vision&security=reality&sni=ads.x5.ru&fp=chrome&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&sid=4326
+vless://1265dfba-4ca9-4c69-bbc5-92d3261f9acb@185.86.147.184:10490?security=reality&encryption=none&pbk=MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI&fp=chrome&spx=%2Fv%2F7zpffawadojhc&type=tcp&flow=xtls-rprx-vision&sni=ads.x5.ru&sid=4326
 vless://128bd8ad-4f6c-4d70-af13-15a2cec331d2@185.71.216.177:2194?flow=xtls-rprx-vision&security=reality&sni=www.apple.com&fp=firefox&pbk=jHtC6ayzhkd_GVNF5TIGPu9iVpqUltBAQj1dpGJHwxs&sid=55986a94e2228791&encryption=none&type=tcp
 vless://12a57f4b-813d-4e0f-b15f-2234c71fd41d@158.160.189.247:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=m.vk.com&fp=random&pbk=Qddpg8luihgzgx4g4uMJklXzlrMCd8L1igJSWrRUvSc&sid=887c0d72e771a934&type=tcp&headerType=none
 vless://12a57f4b-813d-4e0f-b15f-2234c71fd41d@89.208.87.173:8443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=m.vk.com&fp=chrome&pbk=Qddpg8luihgzgx4g4uMJklXzlrMCd8L1igJSWrRUvSc&sid=887c0d72e771a934&type=tcp&headerType=none
@@ -5955,9 +5956,7 @@ vless://c9b4fb55-1634-436f-beb7-3b1db5b0131d@ev.zoom.us:8443?security=tls&type=w
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8551?security=reality&encryption=none&pbk=NUPs5xx7bM6lOvOG7eCPySmpUnuHTD9w8xzcq6Nqa1A&fp=firefox&type=tcp&sni=www.nvidia.com&sid=b584f888
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8551?security=reality&sni=www.nvidia.com&fp=firefox&pbk=NUPs5xx7bM6lOvOG7eCPySmpUnuHTD9w8xzcq6Nqa1A&sid=b584f888
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8553?security=reality&encryption=none&pbk=puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI&fp=firefox&type=tcp&sni=www.samsung.com&sid=0c519095
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8553?security=reality&sni=www.samsung.com&fp=firefox&pbk=puA6wr7eUr7UW86-jB1tmHznY1D9t-utAQ9nOi9QzSI&sid=0c519095
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8559?security=reality&sni=www.apache.org&fp=firefox&pbk=Y0d24istb1kLX3gdhwtC-glu0SAudEiV3A3DIHTXS1Q&sid=56744993
-vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8560?security=reality&sni=www.asus.com&fp=firefox&pbk=NnyjD7J9dvYzvn-3eibTVARb-H-OxeBHuFyD_CbcMCM&sid=d8fb7d63
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8560?security=reality&sni=www.asus.com&fp=firefox&pbk=NnyjD7J9dvYzvn-3eibTVARb-H-OxeBHuFyD_CbcMCM&sid=d8fb7d63&encryption=none&type=tcp
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8561?security=reality&sni=www.ibm.com&fp=firefox&pbk=xvFyIg7ImBZcww1UlqQJiO4sg1j3xwymwxWKeQcXk2M&sid=6441b4de
 vless://c9c0a897-3a9a-461d-9185-50654ed88180@93.77.191.33:8562?type=tcp&security=reality&sni=www.adobe.com&fp=firefox&pbk=YLdhxvr3IyUZTGHCV18PYp3qC9f_9mVSitL9oX11VEI&sid=f31bb8dc
