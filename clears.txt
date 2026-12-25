@@ -160,6 +160,10 @@ vless://0762d8b1-f5b3-4637-a816-9355c040d25e@89.169.90.10:443?security=tls&sni=m
 vless://07a4351f-f5c8-4739-b70a-f76c08c9c9a0@38.145.220.193:443?security=reality&encryption=none&pbk=vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=446efed1ff571486
 vless://07a4351f-f5c8-4739-b70a-f76c08c9c9a0@38.145.220.193:443?security=reality&type=tcp&packetEncoding=none&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=446efed1ff571486&pbk=vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
 vless://07a4ef14-34b3-44b5-bc08-343cc74adc0e@130.49.179.23:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=93Du08FNcqS0CQxN9ADDOE3fBQ_l2jftFLVt0jdNwSc&security=reality&sid=60b2f38b&sni=google.com&type=tcp
+vless://07cd27c8-6f0c-4b8f-9576-ffe922663445@185.86.145.183:52499?alpn=http%2F1.1&encryption=none&fp=edge&path=%2Fr67ws&security=tls&sni=reki67.rullerofthework.tattoo&type=ws
+vless://07cd27c8-6f0c-4b8f-9576-ffe922663445@185.86.145.183:52499?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fr67ws&security=tls&sni=reki67.rullerofthework.tattoo&type=ws
+vless://07cd27c8-6f0c-4b8f-9576-ffe922663445@185.86.145.183:52499?alpn=http%2F1.1&encryption=none&fp=qq&path=%2Fr67ws&security=tls&sni=reki67.rullerofthework.tattoo&type=ws
+vless://07cd27c8-6f0c-4b8f-9576-ffe922663445@185.86.145.183:52499?alpn=http%2F1.1&encryption=none&fp=safari&path=%2Fr67ws&security=tls&sni=reki67.rullerofthework.tattoo&type=ws
 vless://07cd27c8-6f0c-4b8f-9576-ffe922663445@cdn598.birtix-vids.net:52499?security=tls&encryption=none&sni=reki67.rullerofthework.tattoo&alpn=http%2F1.1&type=ws&path=%2Fr67ws&fp=edge
 vless://07cd27c8-6f0c-4b8f-9576-ffe922663445@cdn598.birtix-vids.net:52499?security=tls&encryption=none&sni=reki67.rullerofthework.tattoo&alpn=http%2F1.1&type=ws&path=%2Fr67ws&fp=firefox
 vless://07cd27c8-6f0c-4b8f-9576-ffe922663445@cdn598.birtix-vids.net:52499?security=tls&encryption=none&sni=reki67.rullerofthework.tattoo&alpn=http%2F1.1&type=ws&path=%2Fr67ws&fp=ios
@@ -680,7 +684,10 @@ vless://23edfcca-b804-4fbf-a284-f54ca645192c@54.77.118.105:443?type=ws&security=
 vless://23edfcca-b804-4fbf-a284-f54ca645192c@aws50-3e74.ir-learn.com:443?type=ws&security=tls&fp=chrome&sni=aws50-3e74.ir-learn.com
 vless://2402d74e-dbad-4ce3-9c0b-9202714715dc@as-ee.agveit.pro:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=sCryUbUEVHiZp1a-Dj9ZY7AojIDcJcDru4WpaVDzgFs&sid=d4a1a56044f07e25&sni=as-ee.agveit.pro
 vless://2402d74e-dbad-4ce3-9c0b-9202714715dc@as-ee.agveit.pro:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=sCryUbUEVHiZp1a-Dj9ZY7AojIDcJcDru4WpaVDzgFs&sid=d4a1a56044f07e25&sni=as-ee.agveit.pro&path=&host=
+vless://2407da5e-ab70-47d2-89f6-faf2fc285d00@82.202.176.139:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api28.maxcdn.cx&type=raw
+vless://2407da5e-ab70-47d2-89f6-faf2fc285d00@82.202.176.139:443?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api28.maxcdn.cx&type=raw
 vless://2407da5e-ab70-47d2-89f6-faf2fc285d00@82.202.176.139:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api28.maxcdn.cx&type=raw
+vless://2407da5e-ab70-47d2-89f6-faf2fc285d00@82.202.176.139:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&security=reality&sni=smart-api28.maxcdn.cx&type=raw
 vless://2407da5e-ab70-47d2-89f6-faf2fc285d00@smart-api28.maxcdn.cx:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&sni=smart-api28.maxcdn.cx
 vless://2407da5e-ab70-47d2-89f6-faf2fc285d00@smart-api28.maxcdn.cx:443?security=reality&flow=xtls-rprx-vision&sni=smart-api28.maxcdn.cx&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&fp=android
 vless://2407da5e-ab70-47d2-89f6-faf2fc285d00@smart-api28.maxcdn.cx:443?security=reality&flow=xtls-rprx-vision&sni=smart-api28.maxcdn.cx&pbk=miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI&fp=chrome
