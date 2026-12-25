@@ -606,8 +606,8 @@ vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@pl1.relayhub.icu:8443?type=xhttp&se
 vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@pl1.relayhub.icu:8443?type=xhttp&security=tls&fp=chrome&sni=pl1.relayhub.icu&path=/connect&host=pl1.relayhub.icu&mode=packet-up&packetEncoding=none
 vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@pl2.relaysurf.icu:8443?type=xhttp&security=tls&fp=chrome&sni=pl2.relaysurf.icu&path=/connect&host=pl2.relaysurf.icu&mode=packet-up
 vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@us1.relaysurf.icu:8443?type=xhttp&security=tls&fp=chrome&sni=us1.relaysurf.icu&path=/connect
-vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@us1.relaysurf.icu:8443?type=xhttp&security=tls&fp=chrome&sni=us1.relaysurf.icu&path=/connect&host=us1.relaysurf.icu&mode=packet-up
 vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@us1.relaysurf.icu:8443?type=xhttp&security=tls&fp=chrome&sni=us1.relaysurf.icu&path=/connect&host=us1.relaysurf.icu&mode=packet-up&packetEncoding=none
+vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@us1.relaysurf.icu:8443?type=xhttp&security=tls&fp=chrome&sni=us1.relaysurf.icu&path=/connect&mode=packet-up
 vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@us1.relaysurf.icu:8443?type=xhttp&security=tls&path=/connect&sni=us1.relaysurf.icu&fp=chrome
 vless://3a4a4cef-d1b9-4b7e-9f92-038208791fb9@us2.relayhub.icu:8443?type=xhttp&security=tls&fp=chrome&sni=us2.relayhub.icu&path=/connect&mode=packet-up
 vless://3a4e812e-b3e8-4008-81b6-2d63405736b3@64.188.78.121:30353?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=kLPBaVSLHWbPQUYr3IzAzsDmDl9o2Gh8FcP1ONxxCWk&security=reality&sid=badd0a3410&sni=www.icloud.com&type=tcp
@@ -3189,6 +3189,7 @@ vless://68b053e1-2e92-4180-b3c9-9a5cb50642b7@185.86.147.242:7443/?type=tcp&encry
 vless://68b053e1-2e92-4180-b3c9-9a5cb50642b7@89.208.211.253:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=max.ru&fp=safari&security=reality&pbk=l1aZ57psAgXXvK_uYa4EUNWlZi91sBg7Cc8hC5pB3j0&sid=abcd1234
 vless://68edf96c-83d8-4af6-a2bd-b9a09366551f@141.0.187.166:2053?security=tls&sni=179.254.130.154&alpn=h2&fp=firefox&type=xhttp&host=stream.grandcdn.com&path=%2Fassets%2Fstream-7e92c4%2F&mode=auto
 vless://68edf96c-83d8-4af6-a2bd-b9a09366551f@141.0.187.166:2053?type=xhttp&security=tls&fp=chrome&sni=179.254.130.154&path=/assets/stream-7e92c4/&host=stream.grandcdn.com&mode=auto
+vless://68edf96c-83d8-4af6-a2bd-b9a09366551f@141.0.187.166:2053?type=xhttp&security=tls&fp=firefox&sni=179.254.130.154&path=/assets/stream-7e92c4/&host=stream.grandcdn.com&mode=auto
 vless://690cff03-0a82-457a-8532-4a83491458fb@pl.synatra.net:58730?security=reality&encryption=none&pbk=_-lR8xvn-qaERi-M1iCn6ftH7ChnT0qHHq2GAiROmXA&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dropbox.com
 vless://69d4ab17-6127-4dd2-a5da-b583f29c1993@201.24.113.15:7443?security=tls&sni=rockdash113.argonaft2.online&type=ws&host=rockdash113.argonaft2.online&path=%2Fapi
 vless://6aaa7d1d-8b35-4fd2-ae60-0129ad624935@188.68.218.205:443?encryption=none&security=reality&sni=static-basket-01.wbbasket.ru&fp=chrome&pbk=8dPBbufX7ST4NrD8Etatp_FR_mbd38vXa2ZXCVLxjQ4&sid=0fc62d3cd3089adb&type=grpc&authority=&serviceName=grpc&mode=gun
@@ -3413,6 +3414,7 @@ vless://7f2d908f-9773-42fd-be7d-7c7ccc6682d7@87.58.201.152:8443?type=xhttp&secur
 vless://80183e62-bbbf-44bc-bf61-b668f0e4bbb4@140.174.186.5:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=q02Pca5OGdTkcpCAKds1EjHX49pnnDABufY5vbdRJ2U&sid=f26d7bf37d722479&type=tcp&headerType=none
 vless://802a12fe-44f6-450e-91db-c1c796d6550e@ipviip.kingmna.com:443?type=xhttp&security=tls&fp=firefox&sni=englnd-orng-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir&mode=stream-one
 vless://8064f271-c95c-46cb-d315-aa9afc8bfec5@s4.lomespubg.xyz:80?type=ws&security=none&path=%2F&encryption=none
+vless://808dc7ee-fb1f-48e2-99f0-1ce28f3adbca@9.247.186.123:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=CMkW1axrhEXoiJ6anMz9XEjlfqlAtEZya7L0b5ZPMyw&sid=7de40c5c4663409d&sni=archive6-256ce7f41a40cd.gismeteo.ru
 vless://80e61c9d-5347-4a60-c09d-525812c82481@188.40.236.117:50654?type=ws&security=none&path=%2F&encryption=none
 vless://80e679e1-36ba-4f0d-a0b6-6f14674e18ef@18.171.108.153:443?encryption=none&security=tls&sni=aws13-e282.ir-learn.com&fp=chrome&alpn=http/1.1&type=ws&path=/Cpanel/Api/Logs/key=vrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh
 vless://80e679e1-36ba-4f0d-a0b6-6f14674e18ef@18.171.108.153:443?path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dvrfwk2xglf1to2yeuv6ggwo0ggznutl7ispy8ryea339666zop3s3mqxf8x1feuh%3Fed%23Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=aws13-e282.ir-learn.com
@@ -3759,6 +3761,12 @@ vless://a6f354ee-9a5d-572d-b007-9d0e764aa629@ildefrance2.tofreedom.ru:8443?type=
 vless://a725456f-d38d-40f7-933b-eb477a25731e@23.175.24.78:443?security=reality&encryption=none&pbk=eVUpB5rJx11qjmAWU64bcWY5Jn0JSpd9UWZTDwpGAlE&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=24a3286fe092a0c5
 vless://a7970b8b-800b-45b6-8533-0ba6c37bd18b@109.120.188.1:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4&security=reality&sid=3019a6f3ed332ef1&sni=at.staticedge.cloud&type=raw
 vless://a7970b8b-800b-45b6-8533-0ba6c37bd18b@185.86.144.225:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4&sid=3019a6f3ed332ef1&sni=at.staticedge.cloud
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@13.231.196.219:13105?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&sid=c6c33208&sni=makona.is
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@13.231.196.219:14105?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&sid=c6c33208&sni=makona.is
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@13.231.196.219:26105?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&sid=c6c33208&sni=makona.is
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@16.162.137.159:25105?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&sid=c6c33208&sni=makona.is
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@16.162.137.159:31105?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&sid=c6c33208&sni=makona.is
+vless://a7c5d30b-ce9b-4e34-b5cb-66f8308790ef@16.162.137.159:34105?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg&sid=c6c33208&sni=makona.is
 vless://a7da2b6b-ae4b-4190-b01b-12595b399c1b@221.168.46.13:443?type=raw&security=reality&fp=chrome&pbk=cE6TcI1vtDNH8Qf1Q9bzS3oVb8NZpHcz7X7b9ltBExk&sid=17386762087dee01&sni=www.cloudflare.com
 vless://a7da2b6b-ae4b-4190-b01b-12595b399c1b@221.168.46.13:443?type=tcp&security=reality&fp=chrome&pbk=cE6TcI1vtDNH8Qf1Q9bzS3oVb8NZpHcz7X7b9ltBExk&sid=17386762087dee01&sni=www.cloudflare.com
 vless://a7eb8985-29ba-44a3-8fc0-8fd3b23d16f8@194.53.175.46:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=Wkk0rXJ4gnNxV360dDGqzKV8GBqciXUaZkExqePu3VU&sid=074a3d42a34978da&sni=de07.cloud-metrica.ru
@@ -4223,6 +4231,7 @@ vless://cbc642b4-1b87-4eab-aa3b-79ac296483ff@144.31.174.188:17443?security=reali
 vless://cbc642b4-1b87-4eab-aa3b-79ac296483ff@144.31.174.188:17443?security=reality&type=xhttp&path=%2F&host=www.samsung.com&packetEncoding=none&sni=www.samsung.com&fp=firefox&sid=f28145401b4f633a&pbk=kDEc42JBZxig3BrLD3V1ofs3oJZk15-ANWN-rM0JW10&mode=auto
 vless://cc774caa-2af8-4dde-a9a3-006a829ac009@jp1-ws.xvless.xyz:80?host=jp1-ws.xvless.xyz&security=none&type=ws&path=%2Fwebsocket&encryption=none
 vless://ccf77c73-e06f-4bca-8fa7-08806ada8360@188.114.98.0:443?type=ws&security=tls&fp=unsafe&host=micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
+vless://cd17e7f3-c47a-4e11-af3b-502ae0ba8e0a@52.84.150.59:443?type=xhttp&security=tls&fp=chrome&sni=cfftt.marzex-server.sbs&host=cfftt.marzex-server.sbs&mode=packet-up
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@109.66.98.46:443?fp=firefox&path=/d20896a4ce30&pbk=jIRVNEf9SpuWP2nJrAbHGGIUnfzOmwZZlrNGw-Y-O2Q&security=reality&sid=2d2598d60447a967&sni=e60833x.nl7.h1clayd.click&type=xhttp
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@109.66.98.47:443?fp=ios&path=/0616f2d729aa&pbk=dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw&security=reality&sid=7b2b1a14a6e0630d&sni=fc82dfx.nl8.h1clayd.click&type=xhttp
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.36.10:443?encryption=none&fp=firefox&pbk=zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE&security=reality&serviceName=5b79e8a94241&sid=50a749f0eccb628c&sni=15b171g.nl7.h1clayd.click&type=grpc
@@ -4374,6 +4383,7 @@ vless://d509cb86-3df4-4111-bf8b-a3c1d0a34518@37.139.34.115:5443?flow=xtls-rprx-v
 vless://d509cb86-3df4-4111-bf8b-a3c1d0a34518@37.139.42.214:5443?flow=xtls-rprx-vision&encryption=none&type=tcp&security=reality&fp=chrome&sni=max.ru&pbk=0y72WqjYlRKbU-VzinCglBJt6ZD7GvDhNnkwDHB8l0Q&sid=bad5722c72a038
 vless://d509cb86-3df4-4111-bf8b-a3c1d0a34518@89.208.85.162:6443?flow=xtls-rprx-vision&encryption=none&type=tcp&security=reality&fp=qq&sni=ads.x5.ru&pbk=NQHJZ88t5mdW_YiTrgzsCwoJO0tgK2CP8Cd1HP-_6Gw&sid=bad5722c72a038
 vless://d509cb86-3df4-4111-bf8b-a3c1d0a34518@89.208.85.162:6444?flow=xtls-rprx-vision&encryption=none&type=tcp&security=tls&fp=qq&sni=de-one.cloudload.org&alpn=http/1.1,h2
+vless://d50a4001-5263-4e79-be17-9a8e39aa2bcc@23.27.98.35:443?type=tcp&security=tls&flow=xtls-rprx-vision&fp=chrome&sni=ins.burmy.xyz
 vless://d5447485-c7fd-43a1-b276-9da1ba8ccdab@185.86.145.106:10452?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=L1Ug_ELbeZ_5q9QRzO5Lg_ZMkus9n72aiUfvFirN9Vo&security=reality&sid=c8a79c7b64adca2a&sni=passport.yandex.ru&spx=%2F&type=raw
 vless://d560a15f-56b9-03e8-8a76-0667de6ce83c@95.163.212.64:2443?encryption=none&type=xhttp&security=reality&mode=packet-up&extra=null&fp=qq&sni=ads.x5.ru&pbk=4CH3o5zOMcFNMbnwXnkAg0FFepmsc0QzhahXkUzb1ik&sid=d8c6b58bcbb0c323
 vless://d560a15f-56b9-07d0-8a76-0667de6ce83c@5.188.142.162:443?flow=xtls-rprx-vision&encryption=none&type=tcp&security=reality&fp=qq&sni=ads.x5.ru&pbk=4CH3o5zOMcFNMbnwXnkAg0FFepmsc0QzhahXkUzb1ik&sid=d8c6b58bcbb0c323
