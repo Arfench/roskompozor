@@ -777,6 +777,7 @@ vless://273301ed-86aa-44b1-9a44-f534531939a1@se.altushkavpn.online:443?encryptio
 vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&security=reality&encryption=none&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&type=grpc&serviceName=grpc-tunnel&sni=dl.google.com&sid=aabb&fp=android
 vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&security=reality&encryption=none&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&type=grpc&serviceName=grpc-tunnel&sni=dl.google.com&sid=aabb&fp=chrome
 vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&security=reality&encryption=none&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&type=grpc&serviceName=grpc-tunnel&sni=dl.google.com&sid=aabb&fp=edge
+vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&security=reality&encryption=none&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&type=grpc&serviceName=grpc-tunnel&sni=dl.google.com&sid=aabb&fp=firefox
 vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&security=reality&encryption=none&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&type=grpc&serviceName=grpc-tunnel&sni=dl.google.com&sid=aabb&fp=ios
 vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?mode=multi&security=reality&encryption=none&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&type=grpc&serviceName=grpc-tunnel&sni=dl.google.com&sid=aabb&fp=qq
 vless://277dd0f2-2a43-43bd-b5f1-a5c5d44c3124@176.108.243.97:9881?type=grpc&security=reality&fp=firefox&pbk=Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0&sid=aabb&sni=dl.google.com&mode=multi&serviceName=grpc-tunnel
@@ -5827,7 +5828,7 @@ vless://ca52e2b6-fb9f-4dac-b6dc-49da9923f251@209.200.246.148:443?encryption=none
 vless://ca52e2b6-fb9f-4dac-b6dc-49da9923f251@209.200.246.148:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=f98843107912e782&pbk=uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
 vless://ca678d26-5435-4d13-b378-06c4c3b070ff@5.34.177.164:443?flow=xtls-rprx-vision&fp=firefox&pbk=cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA&security=reality&sid=b2efed6d157e7bb0&sni=gateway.icloud.com&type=tcp
 vless://cabf30b3-d2a3-4d67-b52b-829297ca9a33@188.214.32.218:443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&security=reality&encryption=none&pbk=ye0UyX7fJU0dLkDdXR1V2yHbMU4nTywIqWnADA7PWGQ&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=weather.com&sid=5cb14c83aab91d29
-vless://cacf23fd-33ba-47f7-ad31-15dfd6d64ae7@185.130.115.122:443?security=tls&encryption=none&type=tcp&sni=ru.reddotcorp.org&fp=android
+vless://cacf23fd-33ba-47f7-ad31-15dfd6d64ae7@185.130.115.122:443?security=tls&encryption=none&type=tcp&sni=ru.reddotcorp.org&fp=chrome
 vless://cacf23fd-33ba-47f7-ad31-15dfd6d64ae7@185.130.115.122:443?security=tls&encryption=none&type=tcp&sni=ru.reddotcorp.org&fp=firefox
 vless://cacf23fd-33ba-47f7-ad31-15dfd6d64ae7@185.130.115.122:443?security=tls&encryption=none&type=tcp&sni=ru.reddotcorp.org&fp=ios
 vless://cacf23fd-33ba-47f7-ad31-15dfd6d64ae7@185.130.115.122:443?security=tls&encryption=none&type=tcp&sni=ru.reddotcorp.org&fp=qq
@@ -6543,6 +6544,11 @@ vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?alpn=h2&encryptio
 vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?encryption=none&fp=firefox&mode=gun&security=tls&serviceName=xcterm.de&sni=xcterm.com&type=grpc
 vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?type=grpc&security=tls&fp=firefox&sni=xcterm.com&mode=gun&serviceName=xcterm.de
 vless://f1cdc512-1061-4f94-86f7-cac1870f5b9b@188.225.62.37:443?type=grpc&security=tls&fp=firefox&sni=xcterm.com&serviceName=xcterm.de
+vless://f1dbff03-6b63-47aa-b7e9-9722beb5d9c6@195.80.51.219:443/?type=tcp&encryption=none&flow=&sni=195.80.51.219&security=reality&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&fp=android
+vless://f1dbff03-6b63-47aa-b7e9-9722beb5d9c6@195.80.51.219:443/?type=tcp&encryption=none&flow=&sni=195.80.51.219&security=reality&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&fp=edge
+vless://f1dbff03-6b63-47aa-b7e9-9722beb5d9c6@195.80.51.219:443/?type=tcp&encryption=none&flow=&sni=195.80.51.219&security=reality&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&fp=firefox
+vless://f1dbff03-6b63-47aa-b7e9-9722beb5d9c6@195.80.51.219:443/?type=tcp&encryption=none&flow=&sni=195.80.51.219&security=reality&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&fp=ios
+vless://f1dbff03-6b63-47aa-b7e9-9722beb5d9c6@195.80.51.219:443/?type=tcp&encryption=none&flow=&sni=195.80.51.219&security=reality&pbk=fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI&sid=db04ce8bdb8900f1&fp=qq
 vless://f1e1ac72-7611-4438-acd3-e33454773620@179.253.95.172:2053?type=xhttp&security=tls&fp=chrome&sni=streamlive.portal-guard.com&path=/assets/stream-7e92c4/&host=streamlive.portal-guard.com&mode=auto
 vless://f1e21efd-3942-4e90-bdac-157b373adc01@194.113.35.158:13443?security=reality&encryption=none&pbk=Zl0QDdEV_vEzfFQMYD5tADiY5T16C09vLk8TAira8wU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=13.143.137.83&sid=8d499825cfd1bfe3
 vless://f1e21efd-3942-4e90-bdac-157b373adc01@83.166.238.250:12443?flow=xtls-rprx-vision&security=reality&sni=194.113.35.158&fp=edge&pbk=xT1I-ETfF1w3kJSxW_LqBKpemi7ip43vGhexY3MLcw8&sid=60c7387d501b3dc3
