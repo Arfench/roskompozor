@@ -5011,6 +5011,7 @@ vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?security=reality
 vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?security=reality&type=tcp&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d5f348390b201e86&pbk=7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
 vless://a33f9fb8-51bb-46d0-8d3a-6b54fdc15943@207.244.243.12:443?security=reality&type=tcp&sni=www.cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d5f348390b201e86&pbk=7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
 vless://a348cc34-1655-4cc0-8c31-6ab1992c7ed9@47.85.133.20:8900?security=none&type=tcp
+vless://a348cc34-1655-4cc0-8c31-6ab1992c7ed9@47.85.133.20:8900?type=tcp
 vless://a38b14f3-0215-4e77-a714-4bd71496bb81@91.207.18.88:40444?headerType=none&type=tcp&snispoofing=%7B%0A%20%20%22active%22%20%3A%20true%2C%0A%20%20%22fakeSni%22%20%3A%20%22%22%2C%0A%20%20%22spoofIp%22%20%3A%20%22%22%2C%0A%20%20%22targetPort%22%20%3A%200%0A%7D&encryption=none&security=none
 vless://a3a26b69-84b3-4355-af99-64962794f5e3@77.112.179.209:443?security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dk8cw23t17jcly5pszjw7f1uf073k8cvpihnbfbxftsvaludehjobffxeuqnebd9s&packetEncoding=xudp&alpn=http%2F1.1&sni=aws25-1c33.ir-learn.com&fp=chrome&encryption=none
 vless://a3a26b69-84b3-4355-af99-64962794f5e3@77.112.179.209:443?security=tls&type=ws&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dk8cw23t17jcly5pszjw7f1uf073k8cvpihnbfbxftsvaludehjobffxeuqnebd9s&packetEncoding=xudp&alpn=http%2F1.1&sni=aws25-1c33.ir-learn.com&fp=firefox&encryption=none
