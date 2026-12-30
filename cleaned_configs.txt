@@ -748,8 +748,8 @@ vless://23692a81-6732-4a36-ba57-1dac59250096@ru.puflino.com:443?encryption=none&
 vless://23692a81-6732-4a36-ba57-1dac59250096@ru.puflino.com:443?encryption=none&type=tcp&security=tls&sni=ru.reddotcorp.org&fp=firefox
 vless://23692a81-6732-4a36-ba57-1dac59250096@ru.puflino.com:443?encryption=none&type=tcp&security=tls&sni=ru.reddotcorp.org&fp=ios
 vless://23692a81-6732-4a36-ba57-1dac59250096@ru.puflino.com:443?encryption=none&type=tcp&security=tls&sni=ru.reddotcorp.org&fp=qq
+vless://23692a81-6732-4a36-ba57-1dac59250096@ru.puflino.com:443?type=tcp&security=tls&fp=chrome&sni=ru.reddotcorp.org
 vless://23692a81-6732-4a36-ba57-1dac59250096@ru.puflino.com:443?type=tcp&security=tls&fp=firefox&sni=ru.reddotcorp.org
-vless://23692a81-6732-4a36-ba57-1dac59250096@ru.puflino.com:443?type=tcp&security=tls&fp=qq&sni=ru.reddotcorp.org
 vless://2377a148-5e9b-431f-93f4-a1bbaa3dabe9@h3.1free.us.ci:443/?type=ws&encryption=none&flow=&host=h3.1free.us.ci&path=%2F57252d2116d6439f&security=tls&sni=h3.1free.us.ci&fp=chrome
 vless://238aaab9-46cd-4b07-bc91-c006275dcb1c@144.31.179.104:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=api.orechkin.store&fp=firefox&pbk=Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk&sid=a010989006a71b7d&spx=%2F
 vless://238aaab9-46cd-4b07-bc91-c006275dcb1c@144.31.179.104:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=Zrh8lk7L4wkWip7j92LIEjnymNQJpyolDl_9-CqPtUk&sid=a010989006a71b7d&sni=api.orechkin.store
@@ -7505,7 +7505,8 @@ vless://nasnet@nasnet-162191099-direct.mbghalibaf.com:443?encryption=none&flow=x
 vless://ss-T-ELEGRAM-ID-@conf0088@img.tworiverssoftware.com:2082?encryption=none&mode=gun&security=none&serviceName=clickqa.co.uk&type=grpc
 vless://xxxxxxxxxx1@localhost:444?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=1111111111111111111111111111111111111111111&sid=26a70553&sni=xx.xx
 vless://xxxxxxxxxx1@localhost:444?type=tcp&security=reality&pbk=1111111111111111111111111111111111111111111&fp=chrome&sni=xx.xx&sid=26a70553&spx=%2F&flow=xtls-rprx-vision
-vmess://08d8a02f-115b-484b-8055-14983e4add13@162.159.135.234:80?type=ws&path=08d8a02f-115b-484b-8055-14983e4add13-vm&host=cf5.634193.xyz
+vmess://05b0e596-4b35-4f1a-9209-808941353b65@nl.vpn.guardxvpn.com:22000?type=ws&path=/vynox-nl-vmess-722e73a5
+vmess://08d8a02f-115b-484b-8055-14983e4add13@saas.sin.fan:80?type=ws&path=08d8a02f-115b-484b-8055-14983e4add13-vm&host=cf5.634193.xyz
 vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@www.npmjs.com:443?type=ws&security=tls&path=/ws&host=vmess.lbw666.dpdns.org&sni=vmess.lbw666.dpdns.org
 vmess://0cf6d970-3f1d-4aae-a989-92a8f76ae3db@www.npmjs.com:443?type=ws&security=tls&path=/ws&host=vmess.lbw666.dpdns.org&sni=vmess.lbw666.dpdns.org&fp=chrome
 vmess://2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea@boots-sunny-advisors-coordination.trycloudflare.com:443?type=ws&security=tls&path=/2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm&host=boots-sunny-advisors-coordination.trycloudflare.com&sni=boots-sunny-advisors-coordination.trycloudflare.com
@@ -7519,6 +7520,7 @@ vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@188.114.99.137:443?type=ws&security
 vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@guanwang.awsno.com:443?type=ws&security=tls&path=/hls/cctv5phd.m3u8
 vmess://6a89a215-22bf-4bd7-9642-b95b2e09583a@guanwang.awsno.com:443?type=ws&security=tls&path=/hls/cctv5phd.m3u8&host=guanwang.awsno.com&sni=guanwang.awsno.com
 vmess://9464ca40-dd75-3742-a628-d931a9f413b2@dog-jp.kunlun01dns.com:21015?type=raw
+vmess://c5f7bfab-65d0-4741-9b19-b9665e66c60c@45.194.20.61:23309?type=tcp
 vmess://e47b9f77-60e4-4738-8d53-772b6002e146@47.242.81.94:52080?type=http&path=/QQqun-737805443&host=openai.com
 vmess://e84e6f52-e85e-4fca-9b61-452d301e5113@35.206.206.6:2095?type=ws&path=/e84e6f52-e85e-4fca-9b61-452d301e5113-vm
 vmess://e84e6f52-e85e-4fca-9b61-452d301e5113@35.206.206.6:2095?type=ws&path=/e84e6f52-e85e-4fca-9b61-452d301e5113-vm&host=www.bing.com
@@ -9216,6 +9218,7 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@176.126.192.9:19999?
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@176.126.194.27:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@176.126.194.45:19999
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.83.150.18:19999?
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.83.150.9:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.83.209.171:19999
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.83.209.36:19999
